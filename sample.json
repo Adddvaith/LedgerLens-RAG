@@ -1,0 +1,9 @@
+{
+  "question": "Who approves purchases above AED 5000?",
+  "policies": {
+    "PO-07": "The finance director approves purchases above AED 5000.",
+    "AP-03": "Accounts payable checks the invoice against the goods receipt.",
+    "TR-11": "Travel claims require an itemized receipt within 30 days.",
+    "PO-02": "Purchases below AED 500 require team lead approval."
+  }
+}

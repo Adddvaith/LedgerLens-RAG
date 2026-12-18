@@ -1,0 +1,20 @@
+{
+  "status": "retrieved",
+  "evidence": [
+    {
+      "source": "PO-07",
+      "text": "The finance director approves purchases above AED 5000.",
+      "score": 0.7557
+    },
+    {
+      "source": "PO-02",
+      "text": "Purchases below AED 500 require team lead approval.",
+      "score": 0.2378
+    }
+  ],
+  "draft": {
+    "answer": "finance director",
+    "source": "PO-07",
+    "quote": "The finance director approves purchases above AED 5000."
+  }
+}
